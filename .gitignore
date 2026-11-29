@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Spark Structured Streaming checkpoints
+checkpoints/
+data/
+
+# Airflow logs (part 2)
+part2/airflow/logs/
